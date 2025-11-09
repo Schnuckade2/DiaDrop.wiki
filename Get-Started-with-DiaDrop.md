@@ -1,7 +1,7 @@
 
 
 
-# Go to our newest Realese and download DiaDrop_Setup.exe
+# Go to our newest Release and download DiaDrop_Setup.exe
 
 
 <img width="517" height="597" alt="Screenshot 2025-11-08 111315" src="https://github.com/user-attachments/assets/2351c26d-cc71-4267-9d55-7b12b889dae7" />
