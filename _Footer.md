@@ -1,1 +1,2 @@
-# This Programm was created by Lazy Loop Studio
+For Contact:
+lazyloopstudio@gmail.com
