@@ -18,7 +18,7 @@ Welcome to the Diadrop wiki!
 ## Getting Started
 
 - **Download:** Get the latest installer from the [releases page](https://github.com/Schnuckade2/diadrop/releases).
-- **Wiki:** Go to the DiaDrop [Wiki](https://github.com/Schnuckade2/DiaDrop/wiki/Get-Started-with-DiaDrop) to see, how you can create your first DiaGramm
+- **Wiki:** Go to the Get Started [Wiki](https://github.com/Schnuckade2/DiaDrop/wiki/Get-Started-with-DiaDrop) to see, how you can create your first DiaGram
 - **Installation:** Simple setup process—start creating right away.
 
 
